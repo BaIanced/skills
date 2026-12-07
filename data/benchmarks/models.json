@@ -1,6 +1,141 @@
 {
-  "fetched_at": "2026-11-30T19:25:37Z",
+  "fetched_at": "2026-12-07T19:48:47Z",
   "models": [
+    {
+      "id": "stealth/tinsel-alpha",
+      "canonical_slug": "stealth/tinsel-alpha",
+      "name": "Tinsel Alpha",
+      "context_length": 1048576,
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      }
+    },
+    {
+      "id": "qwen/qwen4-35b-a3b",
+      "canonical_slug": "qwen/qwen4-35b-a3b-20261203",
+      "name": "Qwen: Qwen4 35B A3B",
+      "context_length": 1048576,
+      "pricing": {
+        "prompt": "0.00000006",
+        "completion": "0.00000036",
+        "input_cache_read": "0.000000003"
+      }
+    },
+    {
+      "id": "minimax/minimax-m4",
+      "canonical_slug": "minimax/minimax-m4-20261203",
+      "name": "MiniMax: MiniMax M4",
+      "context_length": 1000000,
+      "pricing": {
+        "prompt": "0.0000008",
+        "completion": "0.0000031",
+        "input_cache_read": "0.00000005"
+      }
+    },
+    {
+      "id": "~recursive/flint-latest:free",
+      "canonical_slug": "~recursive/flint-latest",
+      "name": "Recursive: Flint Latest (free)",
+      "context_length": 262144,
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      }
+    },
+    {
+      "id": "recursive/flint-v1.1:free",
+      "canonical_slug": "recursive/flint-v1.1-20261202",
+      "name": "Recursive: Flint 1.1 (free)",
+      "context_length": 262144,
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      }
+    },
+    {
+      "id": "z-ai/glm-5.4",
+      "canonical_slug": "z-ai/glm-5.4-20261202",
+      "name": "Z.ai: GLM 5.4",
+      "context_length": 1048576,
+      "pricing": {
+        "prompt": "0.0000014",
+        "completion": "0.0000044",
+        "input_cache_read": "0.00000026"
+      }
+    },
+    {
+      "id": "amazon/ergo-1.0",
+      "canonical_slug": "amazon/ergo-1.0-20261201",
+      "name": "Amazon Ergo",
+      "context_length": 1048576,
+      "pricing": {
+        "prompt": "0.000001",
+        "completion": "0.000003",
+        "input_cache_read": "0.00000003"
+      }
+    },
+    {
+      "id": "scaledown/toolcall:free",
+      "canonical_slug": "scaledown/toolcall-20261201",
+      "name": "ScaleDown: Toolcall (free)",
+      "context_length": 1000000,
+      "pricing": {
+        "prompt": "0",
+        "completion": "0"
+      }
+    },
+    {
+      "id": "~google/gemini-hydrogen-latest",
+      "canonical_slug": "~google/gemini-hydrogen-latest",
+      "name": "Google: Gemini Hydrogen Latest",
+      "context_length": 1048576,
+      "pricing": {
+        "prompt": "0.0000015",
+        "completion": "0.0000075",
+        "image": "0.0000015",
+        "audio": "0.0000015",
+        "input_audio_cache": "0.000000075",
+        "web_search": "0.014",
+        "internal_reasoning": "0.0000075",
+        "input_cache_read": "0.000000075",
+        "input_cache_write": "0.0000000833333333333333"
+      }
+    },
+    {
+      "id": "~google/gemini-carbon-latest",
+      "canonical_slug": "~google/gemini-carbon-latest",
+      "name": "Google: Gemini Carbon Latest",
+      "context_length": 1048576,
+      "pricing": {
+        "prompt": "0.000004",
+        "completion": "0.00002",
+        "image": "0.000004",
+        "audio": "0.000004",
+        "input_audio_cache": "0.0000002",
+        "web_search": "0.014",
+        "internal_reasoning": "0.00002",
+        "input_cache_read": "0.0000002",
+        "input_cache_write": "0.000000375"
+      }
+    },
+    {
+      "id": "~google/gemini-neon-latest",
+      "canonical_slug": "~google/gemini-neon-latest",
+      "name": "Google: Gemini Neon Latest",
+      "context_length": 1048576,
+      "pricing": {
+        "prompt": "0.000003",
+        "completion": "0.000015",
+        "image": "0.000003",
+        "audio": "0.000003",
+        "input_audio_cache": "0.00000015",
+        "web_search": "0.014",
+        "internal_reasoning": "0.000015",
+        "input_cache_read": "0.00000015",
+        "input_cache_write": "0.0000000833333333333333"
+      }
+    },
     {
       "id": "~moonshotai/kimi-pro-latest",
       "canonical_slug": "~moonshotai/kimi-pro-latest",
@@ -16,7 +151,7 @@
       "id": "stepfun/step-5",
       "canonical_slug": "stepfun/step-5-20261130",
       "name": "StepFun: Step 5",
-      "context_length": 1000000,
+      "context_length": 1048576,
       "pricing": {
         "prompt": "0.000001",
         "completion": "0.0000027",
@@ -29,9 +164,9 @@
       "name": "inclusionAI: LingSante 3.1 Air VL",
       "context_length": 131072,
       "pricing": {
-        "prompt": "0.00000006",
-        "completion": "0.00000018",
-        "input_cache_read": "0.000000012"
+        "prompt": "0.00000012",
+        "completion": "0.00000036",
+        "input_cache_read": "0.000000024"
       }
     },
     {
@@ -48,7 +183,7 @@
     {
       "id": "upstage/solar-mini-4-5",
       "canonical_slug": "upstage/solar-mini-4-5-20261125",
-      "name": "Upstage: Solar Mini 4.5 (Preview)",
+      "name": "Upstage: Solar Mini 4.5",
       "context_length": 524288,
       "pricing": {
         "prompt": "0.00000001",
@@ -347,7 +482,7 @@
       "id": "inclusionai/ling-3.2-flash",
       "canonical_slug": "inclusionai/ling-3.2-flash-20261113",
       "name": "inclusionAI: Ling 3.2 Flash",
-      "context_length": 1048576,
+      "context_length": 262144,
       "pricing": {
         "prompt": "0.0000003",
         "completion": "0.0000009",
@@ -389,13 +524,14 @@
       }
     },
     {
-      "id": "baidu/ernie-5.5-flash-preview:free",
+      "id": "baidu/ernie-5.5-flash-preview",
       "canonical_slug": "baidu/ernie-5.5-flash-preview-20261110",
-      "name": "Baidu: ERNIE-5.5-Flash-Preview (free)",
+      "name": "Baidu: ERNIE-5.5-Flash-Preview",
       "context_length": 1024000,
       "pricing": {
-        "prompt": "0",
-        "completion": "0"
+        "prompt": "0.00000028",
+        "completion": "0.00000113",
+        "input_cache_read": "0.000000028"
       }
     },
     {
@@ -415,15 +551,15 @@
       "name": "Google: Gemini 4 Carbon",
       "context_length": 1048576,
       "pricing": {
-        "prompt": "0.000002",
-        "completion": "0.00001",
-        "image": "0.000002",
-        "audio": "0.000002",
-        "input_audio_cache": "0.0000001",
+        "prompt": "0.000004",
+        "completion": "0.00002",
+        "image": "0.000004",
+        "audio": "0.000004",
+        "input_audio_cache": "0.0000002",
         "web_search": "0.014",
-        "internal_reasoning": "0.00001",
-        "input_cache_read": "0.0000001",
-        "input_cache_write": "0.0000001875"
+        "internal_reasoning": "0.00002",
+        "input_cache_read": "0.0000002",
+        "input_cache_write": "0.000000375"
       }
     },
     {
@@ -432,15 +568,15 @@
       "name": "Google: Gemini 4 Carbon (batch)",
       "context_length": 1048576,
       "pricing": {
-        "prompt": "0.000001",
-        "completion": "0.000005",
-        "image": "0.000001",
-        "audio": "0.000001",
-        "input_audio_cache": "0.00000005",
+        "prompt": "0.000002",
+        "completion": "0.00001",
+        "image": "0.000002",
+        "audio": "0.000002",
+        "input_audio_cache": "0.0000001",
         "web_search": "0.014",
-        "internal_reasoning": "0.000005",
-        "input_cache_read": "0.00000005",
-        "input_cache_write": "0.0000001875"
+        "internal_reasoning": "0.00001",
+        "input_cache_read": "0.0000001",
+        "input_cache_write": "0.000000375"
       }
     },
     {
@@ -490,9 +626,21 @@
       "pricing": {
         "prompt": "0.0000001",
         "completion": "0.0000005",
-        "web_search": "0.0025",
-        "input_cache_read": "0.000000004",
-        "input_cache_write": "0.000000125"
+        "input_cache_read": "0.000000004"
+      }
+    },
+    {
+      "id": "anthropic/claude-mythos-5.2",
+      "canonical_slug": "anthropic/claude-mythos-5.2-20261109",
+      "name": "Anthropic: Claude Mythos 5.2",
+      "context_length": 1000000,
+      "pricing": {
+        "prompt": "0.000008",
+        "completion": "0.00004",
+        "web_search": "0.01",
+        "input_cache_read": "0.0000002",
+        "input_cache_write": "0.00001",
+        "input_cache_write_1h": "0.000016"
       }
     },
     {
@@ -553,11 +701,11 @@
       "id": "ricursiveai/ripple-65b-preview",
       "canonical_slug": "ricursiveai/ripple-65b-preview-20261104",
       "name": "Ricursive: Ripple 65B Preview",
-      "context_length": 1048576,
+      "context_length": 131072,
       "pricing": {
-        "prompt": "0.0000001",
-        "completion": "0.0000003",
-        "input_cache_read": "0.000000025"
+        "prompt": "0.0000002",
+        "completion": "0.0000006",
+        "input_cache_read": "0.00000002"
       }
     },
     {
@@ -566,9 +714,9 @@
       "name": "Tencent: Hy4",
       "context_length": 1048576,
       "pricing": {
-        "prompt": "0.000000417",
-        "completion": "0.0000012505",
-        "input_cache_read": "0.000000021"
+        "prompt": "0.000000834",
+        "completion": "0.000002501",
+        "input_cache_read": "0.000000042"
       }
     },
     {
@@ -591,6 +739,56 @@
         "prompt": "0.00000037",
         "completion": "0.00000125",
         "input_cache_read": "0.000000075"
+      }
+    },
+    {
+      "id": "openai/gpt-5.6-cyber",
+      "canonical_slug": "openai/gpt-5.6-cyber-20260807",
+      "name": "OpenAI: GPT-5.6 Cyber",
+      "context_length": 400000,
+      "pricing": {
+        "prompt": "0.0000125",
+        "completion": "0.000075",
+        "web_search": "0.01",
+        "input_cache_read": "0.00000125",
+        "input_cache_write": "0.000015625",
+        "overrides": [
+          {
+            "min_prompt_tokens": 272000,
+            "prompt": "0.000025",
+            "completion": "0.0001125",
+            "input_cache_read": "0.0000025",
+            "input_cache_write": "0.00003125"
+          }
+        ]
+      }
+    },
+    {
+      "id": "anthropic/claude-mythos-5",
+      "canonical_slug": "anthropic/claude-mythos-5-20260609",
+      "name": "Anthropic: Claude Mythos 5",
+      "context_length": 1000000,
+      "pricing": {
+        "prompt": "0.00001",
+        "completion": "0.00005",
+        "web_search": "0.01",
+        "input_cache_read": "0.000001",
+        "input_cache_write": "0.0000125",
+        "input_cache_write_1h": "0.00002"
+      }
+    },
+    {
+      "id": "anthropic/claude-mythos-5.1",
+      "canonical_slug": "anthropic/claude-mythos-5.1-20260901",
+      "name": "Anthropic: Claude Mythos 5.1",
+      "context_length": 1000000,
+      "pricing": {
+        "prompt": "0.00001",
+        "completion": "0.00005",
+        "web_search": "0.01",
+        "input_cache_read": "0.00000025",
+        "input_cache_write": "0.0000125",
+        "input_cache_write_1h": "0.00002"
       }
     },
     {
@@ -709,7 +907,7 @@
       "context_length": 1048576,
       "pricing": {
         "prompt": "0.000000253",
-        "completion": "0.0000088",
+        "completion": "0.0000081",
         "input_cache_read": "0.00000018"
       }
     },
@@ -722,16 +920,6 @@
         "prompt": "0.000000372",
         "completion": "0.000005583",
         "input_cache_read": "0.0000001"
-      }
-    },
-    {
-      "id": "recursive/flint-v1.0:free",
-      "canonical_slug": "recursive/flint-v1.0-20261021",
-      "name": "Recursive: Flint (free)",
-      "context_length": 262144,
-      "pricing": {
-        "prompt": "0",
-        "completion": "0"
       }
     },
     {
@@ -767,90 +955,9 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash 1017",
       "context_length": 1048576,
       "pricing": {
-        "prompt": "0.00000015",
-        "completion": "0.0000006",
-        "input_cache_read": "0.000000003",
-        "overrides": [
-          {
-            "utc_days": [
-              "saturday",
-              "sunday"
-            ],
-            "prompt": "0.00000015",
-            "completion": "0.0000006",
-            "input_cache_read": "0.000000003"
-          },
-          {
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_start": 0,
-            "utc_end": 100,
-            "prompt": "0.00000015",
-            "completion": "0.0000006",
-            "input_cache_read": "0.000000003"
-          },
-          {
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_start": 100,
-            "utc_end": 400,
-            "prompt": "0.0000003",
-            "completion": "0.0000012",
-            "input_cache_read": "0.000000006"
-          },
-          {
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_start": 400,
-            "utc_end": 600,
-            "prompt": "0.00000015",
-            "completion": "0.0000006",
-            "input_cache_read": "0.000000003"
-          },
-          {
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_start": 600,
-            "utc_end": 1000,
-            "prompt": "0.0000003",
-            "completion": "0.0000012",
-            "input_cache_read": "0.000000006"
-          },
-          {
-            "utc_days": [
-              "monday",
-              "tuesday",
-              "wednesday",
-              "thursday",
-              "friday"
-            ],
-            "utc_start": 1000,
-            "utc_end": 0,
-            "prompt": "0.00000015",
-            "completion": "0.0000006",
-            "input_cache_read": "0.000000003"
-          }
-        ]
+        "prompt": "0.00000002",
+        "completion": "0.0000002",
+        "input_cache_read": "0.000000001"
       }
     },
     {
@@ -862,6 +969,17 @@
         "prompt": "0.000000035",
         "completion": "0.000000149",
         "input_cache_read": "0.0000000029"
+      }
+    },
+    {
+      "id": "deepseek/deepseek-v4.1-flash-1017:tee",
+      "canonical_slug": "deepseek/deepseek-v4.1-flash-20261017",
+      "name": "DeepSeek: DeepSeek V4.1 Flash 1017 (TEE)",
+      "context_length": 1048576,
+      "pricing": {
+        "prompt": "0.0000003",
+        "completion": "0.0000012",
+        "input_cache_read": "0.000000006"
       }
     },
     {
@@ -915,7 +1033,7 @@
       "context_length": 1048576,
       "pricing": {
         "prompt": "0.00000015",
-        "completion": "0.00000045",
+        "completion": "0.00000047",
         "input_cache_read": "0.00000002"
       }
     },
@@ -956,15 +1074,15 @@
       "name": "Google: Gemini 4 Argon",
       "context_length": 1048576,
       "pricing": {
-        "prompt": "0.000002",
-        "completion": "0.00001",
-        "image": "0.000002",
-        "audio": "0.000002",
-        "input_audio_cache": "0.0000001",
+        "prompt": "0.000004",
+        "completion": "0.00002",
+        "image": "0.000004",
+        "audio": "0.000004",
+        "input_audio_cache": "0.0000002",
         "web_search": "0.014",
-        "internal_reasoning": "0.00001",
-        "input_cache_read": "0.0000001",
-        "input_cache_write": "0.0000001875"
+        "internal_reasoning": "0.00002",
+        "input_cache_read": "0.0000002",
+        "input_cache_write": "0.000000375"
       }
     },
     {
@@ -973,15 +1091,15 @@
       "name": "Google: Gemini 4 Argon (batch)",
       "context_length": 1048576,
       "pricing": {
-        "prompt": "0.000001",
-        "completion": "0.000005",
-        "image": "0.000001",
-        "audio": "0.000001",
-        "input_audio_cache": "0.00000005",
+        "prompt": "0.000002",
+        "completion": "0.00001",
+        "image": "0.000002",
+        "audio": "0.000002",
+        "input_audio_cache": "0.0000001",
         "web_search": "0.014",
-        "internal_reasoning": "0.000005",
-        "input_cache_read": "0.00000005",
-        "input_cache_write": "0.0000001875"
+        "internal_reasoning": "0.00001",
+        "input_cache_read": "0.0000001",
+        "input_cache_write": "0.000000375"
       }
     },
     {
@@ -1012,19 +1130,8 @@
       "pricing": {
         "prompt": "0.000004",
         "completion": "0.00002",
-        "web_search": "0.01",
+        "web_search": "0.0025",
         "input_cache_read": "0.0000002"
-      }
-    },
-    {
-      "id": "stepfun/step-5-preview",
-      "canonical_slug": "stepfun/step-5-preview-20261008",
-      "name": "StepFun: Step 5 Preview",
-      "context_length": 262144,
-      "pricing": {
-        "prompt": "0.000001",
-        "completion": "0.0000027",
-        "input_cache_read": "0.0000001"
       }
     },
     {
@@ -1104,9 +1211,9 @@
       "name": "inclusionAI: Ling 3.1 Flash",
       "context_length": 1048576,
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.000000225",
-        "input_cache_read": "0.000000015"
+        "prompt": "0.0000003",
+        "completion": "0.0000009",
+        "input_cache_read": "0.00000006"
       }
     },
     {
@@ -1288,17 +1395,6 @@
         "prompt": "0.000003",
         "completion": "0.000006",
         "input_cache_read": "0.00000075"
-      }
-    },
-    {
-      "id": "upstage/solar-mini4",
-      "canonical_slug": "upstage/solar-mini4-20260922",
-      "name": "Upstage: Solar Mini 4",
-      "context_length": 524288,
-      "pricing": {
-        "prompt": "0.00000005",
-        "completion": "0.0000002",
-        "input_cache_read": "0.000000005"
       }
     },
     {
@@ -1628,9 +1724,9 @@
       "name": "DeepSeek: DeepSeek Pro Latest",
       "context_length": 1048576,
       "pricing": {
-        "prompt": "0.0000000999",
-        "completion": "0.000005",
-        "input_cache_read": "0.0000000999"
+        "prompt": "0.0000001259",
+        "completion": "0.0000044",
+        "input_cache_read": "0.00000013"
       }
     },
     {
@@ -1639,9 +1735,20 @@
       "name": "DeepSeek: DeepSeek Flash Latest",
       "context_length": 1048576,
       "pricing": {
-        "prompt": "0.000000036",
-        "completion": "0.0000005",
-        "input_cache_read": "0.00000001"
+        "prompt": "0.00000002",
+        "completion": "0.0000002",
+        "input_cache_read": "0.000000001"
+      }
+    },
+    {
+      "id": "~deepseek/deepseek-flash-latest:tee",
+      "canonical_slug": "~deepseek/deepseek-flash-latest",
+      "name": "DeepSeek: DeepSeek Flash Latest (TEE)",
+      "context_length": 1048576,
+      "pricing": {
+        "prompt": "0.0000003",
+        "completion": "0.0000012",
+        "input_cache_read": "0.000000006"
       }
     },
     {
@@ -1674,7 +1781,6 @@
       "pricing": {
         "prompt": "0.000008",
         "completion": "0.00004",
-        "web_search": "0.01",
         "input_cache_read": "0.0000004",
         "input_cache_write": "0.00001",
         "overrides": [
@@ -1696,7 +1802,6 @@
       "pricing": {
         "prompt": "0.000002",
         "completion": "0.00001",
-        "web_search": "0.01",
         "input_cache_read": "0.0000001",
         "input_cache_write": "0.0000025",
         "overrides": [
@@ -1718,7 +1823,6 @@
       "pricing": {
         "prompt": "0.000001",
         "completion": "0.000005",
-        "web_search": "0.01",
         "input_cache_read": "0.00000005",
         "input_cache_write": "0.00000125",
         "overrides": [
@@ -1740,7 +1844,6 @@
       "pricing": {
         "prompt": "0.0000001",
         "completion": "0.0000005",
-        "web_search": "0.01",
         "input_cache_read": "0.00000001",
         "input_cache_write": "0.000000125",
         "overrides": [
@@ -1803,8 +1906,8 @@
       "name": "DeepSeek: DeepSeek V4.1 Flash",
       "context_length": 1048576,
       "pricing": {
-        "prompt": "0.000000051",
-        "completion": "0.000000567",
+        "prompt": "0.0000000503",
+        "completion": "0.00000048",
         "input_cache_read": "0.000000018"
       }
     },
@@ -1948,7 +2051,6 @@
       "pricing": {
         "prompt": "0.00000125",
         "completion": "0.00000425",
-        "web_search": "0.01",
         "input_cache_read": "0.00000015"
       }
     },
@@ -2031,25 +2133,9 @@
       "name": "Tencent: Hy4 preview",
       "context_length": 1048576,
       "pricing": {
-        "prompt": "0.0000007506",
-        "completion": "0.0000022509",
-        "input_cache_read": "0.0000000378",
-        "overrides": [
-          {
-            "utc_start": 0,
-            "utc_end": 1600,
-            "prompt": "0.000000834",
-            "completion": "0.000002501",
-            "input_cache_read": "0.000000042"
-          },
-          {
-            "utc_start": 1600,
-            "utc_end": 0,
-            "prompt": "0.0000007506",
-            "completion": "0.0000022509",
-            "input_cache_read": "0.0000000378"
-          }
-        ]
+        "prompt": "0.000000834",
+        "completion": "0.000002501",
+        "input_cache_read": "0.000000042"
       }
     },
     {
@@ -2059,8 +2145,19 @@
       "context_length": 1048576,
       "pricing": {
         "prompt": "0.0000000356",
-        "completion": "0.0000000815",
+        "completion": "0.0000000784",
         "input_cache_read": "0.00000003"
+      }
+    },
+    {
+      "id": "~z-ai/glm-flash-latest:tee",
+      "canonical_slug": "~z-ai/glm-flash-latest",
+      "name": "Z.ai: GLM Flash Latest (TEE)",
+      "context_length": 1048576,
+      "pricing": {
+        "prompt": "0.00000008",
+        "completion": "0.0000005",
+        "input_cache_read": "0.000000012"
       }
     },
     {
@@ -2081,7 +2178,7 @@
       "context_length": 1048576,
       "pricing": {
         "prompt": "0.0000000356",
-        "completion": "0.0000000815",
+        "completion": "0.0000000784",
         "input_cache_read": "0.00000003"
       }
     },
@@ -2094,6 +2191,17 @@
         "prompt": "0.000000023",
         "completion": "0.000000068",
         "input_cache_read": "0.000000009"
+      }
+    },
+    {
+      "id": "z-ai/glm-5.3-flash:tee",
+      "canonical_slug": "z-ai/glm-5.3-flash-20260826",
+      "name": "Z.ai: GLM 5.3 Flash (TEE)",
+      "context_length": 1048576,
+      "pricing": {
+        "prompt": "0.00000008",
+        "completion": "0.0000005",
+        "input_cache_read": "0.000000012"
       }
     },
     {
@@ -2145,9 +2253,9 @@
       "name": "Z.ai: GLM Latest",
       "context_length": 1048576,
       "pricing": {
-        "prompt": "0.0000000698",
-        "completion": "0.00000132",
-        "input_cache_read": "0.0000000703"
+        "prompt": "0.0000012",
+        "completion": "0.000004",
+        "input_cache_read": "0.00000022"
       }
     },
     {
@@ -2166,7 +2274,7 @@
       "name": "Z.ai: GLM 5.3",
       "context_length": 1048576,
       "pricing": {
-        "prompt": "0.0000000699",
+        "prompt": "0.0000000697",
         "completion": "0.0000014",
         "input_cache_read": "0.0000000689"
       }
@@ -2265,9 +2373,9 @@
       "name": "DeepSeek: DeepSeek V4 Pro 0813",
       "context_length": 1048576,
       "pricing": {
-        "prompt": "0.0000000999",
-        "completion": "0.000005",
-        "input_cache_read": "0.0000000999"
+        "prompt": "0.0000001259",
+        "completion": "0.0000044",
+        "input_cache_read": "0.00000013"
       }
     },
     {
@@ -2314,11 +2422,11 @@
       "id": "nvidia/nemotron-3.5-lightning",
       "canonical_slug": "nvidia/nemotron-3.5-lightning-20260807",
       "name": "NVIDIA: Nemotron 3.5 Lightning",
-      "context_length": 1048576,
+      "context_length": 262144,
       "pricing": {
-        "prompt": "0.00000007",
-        "completion": "0.0000002",
-        "input_cache_read": "0.00000004"
+        "prompt": "0.00000006",
+        "completion": "0.00000016",
+        "input_cache_read": "0.00000003"
       }
     },
     {
@@ -2337,10 +2445,10 @@
       "name": "Sakana: Sakana Namazu",
       "context_length": 262144,
       "pricing": {
-        "prompt": "0.00000095",
-        "completion": "0.000004",
+        "prompt": "0.0000019",
+        "completion": "0.000006",
         "web_search": "0.007",
-        "input_cache_read": "0.00000015"
+        "input_cache_read": "0.0000003"
       }
     },
     {
@@ -2394,9 +2502,9 @@
       "name": "DeepSeek: DeepSeek V4 Flash Latest",
       "context_length": 1048576,
       "pricing": {
-        "prompt": "0.00000004532",
-        "completion": "0.00000013596",
-        "input_cache_read": "0.000000001442"
+        "prompt": "0.0000000458",
+        "completion": "0.00000027",
+        "input_cache_read": "0.000000035"
       }
     },
     {
@@ -2405,9 +2513,9 @@
       "name": "DeepSeek: DeepSeek V4 Flash 0731",
       "context_length": 1048576,
       "pricing": {
-        "prompt": "0.0000000456",
-        "completion": "0.00000027",
-        "input_cache_read": "0.000000035"
+        "prompt": "0.00000006",
+        "completion": "0.00000018",
+        "input_cache_read": "0.000000015"
       }
     },
     {
@@ -2595,7 +2703,7 @@
       "context_length": 1048576,
       "pricing": {
         "prompt": "0.000000192",
-        "completion": "0.000016",
+        "completion": "0.0000159",
         "input_cache_read": "0.000000182"
       }
     },
@@ -2796,18 +2904,18 @@
       "name": "OpenAI: GPT-5.6 Sol Pro",
       "context_length": 1050000,
       "pricing": {
-        "prompt": "0.000004",
-        "completion": "0.00002",
+        "prompt": "0.000005",
+        "completion": "0.00003",
         "web_search": "0.01",
-        "input_cache_read": "0.0000004",
-        "input_cache_write": "0.000005",
+        "input_cache_read": "0.0000005",
+        "input_cache_write": "0.00000625",
         "overrides": [
           {
             "min_prompt_tokens": 272000,
-            "prompt": "0.000008",
-            "completion": "0.00003",
-            "input_cache_read": "0.0000008",
-            "input_cache_write": "0.00001"
+            "prompt": "0.00001",
+            "completion": "0.000045",
+            "input_cache_read": "0.000001",
+            "input_cache_write": "0.0000125"
           }
         ]
       }
@@ -2818,18 +2926,18 @@
       "name": "OpenAI: GPT-5.6 Sol Pro (batch)",
       "context_length": 1050000,
       "pricing": {
-        "prompt": "0.000002",
-        "completion": "0.00001",
+        "prompt": "0.0000025",
+        "completion": "0.000015",
         "web_search": "0.01",
-        "input_cache_read": "0.0000002",
-        "input_cache_write": "0.0000025",
+        "input_cache_read": "0.00000025",
+        "input_cache_write": "0.000003125",
         "overrides": [
           {
             "min_prompt_tokens": 272000,
-            "prompt": "0.000004",
-            "completion": "0.000015",
-            "input_cache_read": "0.0000004",
-            "input_cache_write": "0.000005"
+            "prompt": "0.000005",
+            "completion": "0.0000225",
+            "input_cache_read": "0.0000005",
+            "input_cache_write": "0.00000625"
           }
         ]
       }
@@ -2840,18 +2948,18 @@
       "name": "OpenAI: GPT-5.6 Sol",
       "context_length": 1050000,
       "pricing": {
-        "prompt": "0.000004",
-        "completion": "0.00002",
+        "prompt": "0.000005",
+        "completion": "0.00003",
         "web_search": "0.01",
-        "input_cache_read": "0.0000004",
-        "input_cache_write": "0.000005",
+        "input_cache_read": "0.0000005",
+        "input_cache_write": "0.00000625",
         "overrides": [
           {
             "min_prompt_tokens": 272000,
-            "prompt": "0.000008",
-            "completion": "0.00003",
-            "input_cache_read": "0.0000008",
-            "input_cache_write": "0.00001"
+            "prompt": "0.00001",
+            "completion": "0.000045",
+            "input_cache_read": "0.000001",
+            "input_cache_write": "0.0000125"
           }
         ]
       }
@@ -2862,18 +2970,18 @@
       "name": "OpenAI: GPT-5.6 Sol (batch)",
       "context_length": 1050000,
       "pricing": {
-        "prompt": "0.000002",
-        "completion": "0.00001",
+        "prompt": "0.0000025",
+        "completion": "0.000015",
         "web_search": "0.01",
-        "input_cache_read": "0.0000002",
-        "input_cache_write": "0.0000025",
+        "input_cache_read": "0.00000025",
+        "input_cache_write": "0.000003125",
         "overrides": [
           {
             "min_prompt_tokens": 272000,
-            "prompt": "0.000004",
-            "completion": "0.000015",
-            "input_cache_read": "0.0000004",
-            "input_cache_write": "0.000005"
+            "prompt": "0.000005",
+            "completion": "0.0000225",
+            "input_cache_read": "0.0000005",
+            "input_cache_write": "0.00000625"
           }
         ]
       }
@@ -2906,7 +3014,6 @@
       "pricing": {
         "prompt": "0.000002",
         "completion": "0.000006",
-        "web_search": "0.01",
         "input_cache_read": "0.0000005",
         "input_cache_write": "0",
         "overrides": [
@@ -3066,7 +3173,7 @@
       "context_length": 1048576,
       "pricing": {
         "prompt": "0.000000007",
-        "completion": "0.0000063",
+        "completion": "0.0000058",
         "input_cache_read": "0.000000006"
       }
     },
@@ -3129,8 +3236,8 @@
       "name": "NVIDIA: Nemotron 3 Ultra",
       "context_length": 262144,
       "pricing": {
-        "prompt": "0.0000005",
-        "completion": "0.00000215",
+        "prompt": "0.00000025",
+        "completion": "0.000002",
         "input_cache_read": "0.0000001"
       }
     },
@@ -3438,7 +3545,6 @@
       "pricing": {
         "prompt": "0.00000075",
         "completion": "0.0000045",
-        "web_search": "0.01",
         "input_cache_read": "0.000000075"
       }
     },
@@ -3448,15 +3554,15 @@
       "name": "Google: Gemini Pro Latest",
       "context_length": 1048576,
       "pricing": {
-        "prompt": "0.000002",
-        "completion": "0.00001",
-        "image": "0.000002",
-        "audio": "0.000002",
-        "input_audio_cache": "0.0000001",
+        "prompt": "0.000004",
+        "completion": "0.00002",
+        "image": "0.000004",
+        "audio": "0.000004",
+        "input_audio_cache": "0.0000002",
         "web_search": "0.014",
-        "internal_reasoning": "0.00001",
-        "input_cache_read": "0.0000001",
-        "input_cache_write": "0.0000001875"
+        "internal_reasoning": "0.00002",
+        "input_cache_read": "0.0000002",
+        "input_cache_write": "0.000000375"
       }
     },
     {
@@ -3545,9 +3651,9 @@
       "name": "Qwen: Qwen3.6 35B A3B",
       "context_length": 262144,
       "pricing": {
-        "prompt": "0.0000001",
-        "completion": "0.00000089",
-        "input_cache_read": "0.000000035"
+        "prompt": "0.000000117",
+        "completion": "0.000000878",
+        "input_cache_read": "0.000000105"
       }
     },
     {
@@ -3556,8 +3662,9 @@
       "name": "Qwen: Qwen3.6 27B",
       "context_length": 262144,
       "pricing": {
-        "prompt": "0.00000032",
-        "completion": "0.0000032"
+        "prompt": "0.00000025",
+        "completion": "0.00000243",
+        "input_cache_read": "0.000000025"
       }
     },
     {
@@ -3642,8 +3749,8 @@
       "name": "DeepSeek: DeepSeek V4 Pro 0423",
       "context_length": 1048576,
       "pricing": {
-        "prompt": "0.00000072684",
-        "completion": "0.0000015287",
+        "prompt": "0.00000069642",
+        "completion": "0.0000015357",
         "input_cache_read": "0.00000021"
       }
     },
@@ -3691,9 +3798,9 @@
       "name": "MoonshotAI: Kimi K2.6",
       "context_length": 262144,
       "pricing": {
-        "prompt": "0.00000065",
-        "completion": "0.00000341",
-        "input_cache_read": "0.00000015"
+        "prompt": "0.00000095",
+        "completion": "0.000004",
+        "input_cache_read": "0.00000016"
       }
     },
     {
@@ -3742,8 +3849,8 @@
       "context_length": 262144,
       "pricing": {
         "prompt": "0.0000000765",
-        "completion": "0.000000255",
-        "input_cache_read": "0.0000000425"
+        "completion": "0.0000002295",
+        "input_cache_read": "0.00000003825"
       }
     },
     {
@@ -4000,9 +4107,9 @@
       "name": "Qwen: Qwen3.5-9B",
       "context_length": 262144,
       "pricing": {
-        "prompt": "0.000000079",
-        "completion": "0.000000116",
-        "input_cache_read": "0.000000071"
+        "prompt": "0.000000085",
+        "completion": "0.000000125",
+        "input_cache_read": "0.0000000765"
       }
     },
     {
@@ -4390,8 +4497,9 @@
       "name": "MoonshotAI: Kimi K2.5",
       "context_length": 262144,
       "pricing": {
-        "prompt": "0.0000006",
-        "completion": "0.000003"
+        "prompt": "0.0000005",
+        "completion": "0.0000025",
+        "input_cache_read": "0.00000015"
       }
     },
     {
@@ -4446,7 +4554,6 @@
       "pricing": {
         "prompt": "0.00000175",
         "completion": "0.000014",
-        "web_search": "0.01",
         "input_cache_read": "0.000000175"
       }
     },
@@ -4454,7 +4561,7 @@
       "id": "z-ai/glm-4.7",
       "canonical_slug": "z-ai/glm-4.7-20251222",
       "name": "Z.ai: GLM 4.7",
-      "context_length": 204800,
+      "context_length": 202752,
       "pricing": {
         "prompt": "0.0000004",
         "completion": "0.00000175",
@@ -4511,7 +4618,6 @@
       "pricing": {
         "prompt": "0.00000175",
         "completion": "0.000014",
-        "web_search": "0.01",
         "input_cache_read": "0.000000175"
       }
     },
@@ -4562,17 +4668,6 @@
       }
     },
     {
-      "id": "mistralai/devstral-2512",
-      "canonical_slug": "mistralai/devstral-2512",
-      "name": "Mistral: Devstral 2 2512",
-      "context_length": 262144,
-      "pricing": {
-        "prompt": "0.0000004",
-        "completion": "0.000002",
-        "input_cache_read": "0.00000004"
-      }
-    },
-    {
       "id": "relace/relace-search",
       "canonical_slug": "relace/relace-search-20251208",
       "name": "Relace: Relace Search",
@@ -4601,7 +4696,6 @@
       "pricing": {
         "prompt": "0.00000125",
         "completion": "0.00001",
-        "web_search": "0.01",
         "input_cache_read": "0.000000125"
       }
     },
@@ -4611,8 +4705,8 @@
       "name": "Amazon: Nova 2 Lite",
       "context_length": 1000000,
       "pricing": {
-        "prompt": "0.0000003",
-        "completion": "0.0000025"
+        "prompt": "0.00000033",
+        "completion": "0.00000275"
       }
     },
     {
@@ -4687,9 +4781,9 @@
       "name": "DeepSeek: DeepSeek V3.2",
       "context_length": 163840,
       "pricing": {
-        "prompt": "0.00000026",
-        "completion": "0.00000038",
-        "input_cache_read": "0.00000013"
+        "prompt": "0.00000028",
+        "completion": "0.00000042",
+        "input_cache_read": "0.000000028"
       }
     },
     {
@@ -4770,7 +4864,6 @@
       "pricing": {
         "prompt": "0.00000125",
         "completion": "0.00001",
-        "web_search": "0.01",
         "input_cache_read": "0.00000013"
       }
     },
@@ -4782,7 +4875,6 @@
       "pricing": {
         "prompt": "0.00000025",
         "completion": "0.000002",
-        "web_search": "0.01",
         "input_cache_read": "0.00000003"
       }
     },
@@ -4826,22 +4918,9 @@
       "name": "OpenAI: gpt-oss-safeguard-20b",
       "context_length": 131072,
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.0000003",
-        "input_cache_read": "0.0000000375"
-      }
-    },
-    {
-      "id": "openai/gpt-5-image-mini",
-      "canonical_slug": "openai/gpt-5-image-mini",
-      "name": "OpenAI: GPT-5 Image Mini",
-      "context_length": 400000,
-      "pricing": {
-        "prompt": "0.0000025",
-        "completion": "0.000002",
-        "image_output": "0.000008",
-        "web_search": "0.01",
-        "input_cache_read": "0.00000025"
+        "prompt": "0.00000017",
+        "completion": "0.00000036",
+        "input_cache_read": "0.00000009"
       }
     },
     {
@@ -4968,17 +5047,7 @@
         "web_search": "0.01",
         "input_cache_read": "0.0000003",
         "input_cache_write": "0.00000375",
-        "input_cache_write_1h": "0.000006",
-        "overrides": [
-          {
-            "min_prompt_tokens": 200000,
-            "prompt": "0.000006",
-            "completion": "0.0000225",
-            "input_cache_read": "0.0000006",
-            "input_cache_write": "0.0000075",
-            "input_cache_write_1h": "0.000012"
-          }
-        ]
+        "input_cache_write_1h": "0.000006"
       }
     },
     {
@@ -5070,16 +5139,6 @@
         "prompt": "0.0000001",
         "completion": "0.0000011",
         "input_cache_read": "0.00000007"
-      }
-    },
-    {
-      "id": "moonshotai/kimi-k2-0905",
-      "canonical_slug": "moonshotai/kimi-k2-0905",
-      "name": "MoonshotAI: Kimi K2 0905",
-      "context_length": 262144,
-      "pricing": {
-        "prompt": "0.0000006",
-        "completion": "0.0000025"
       }
     },
     {
@@ -5193,9 +5252,8 @@
       "name": "OpenAI: gpt-oss-120b",
       "context_length": 131072,
       "pricing": {
-        "prompt": "0.00000005",
-        "completion": "0.00000025",
-        "input_cache_read": "0.00000005"
+        "prompt": "0.00000009",
+        "completion": "0.00000036"
       }
     },
     {
@@ -5214,9 +5272,9 @@
       "name": "OpenAI: gpt-oss-20b",
       "context_length": 131072,
       "pricing": {
-        "prompt": "0.000000075",
-        "completion": "0.0000003",
-        "input_cache_read": "0.0000000375"
+        "prompt": "0.00000003",
+        "completion": "0.00000013",
+        "input_cache_read": "0.00000003"
       }
     },
     {
@@ -5444,50 +5502,6 @@
       }
     },
     {
-      "id": "google/gemini-2.5-flash",
-      "canonical_slug": "google/gemini-2.5-flash",
-      "name": "Google: Gemini 2.5 Flash",
-      "context_length": 1048576,
-      "pricing": {
-        "prompt": "0.0000003",
-        "completion": "0.0000025",
-        "image": "0.0000003",
-        "audio": "0.000001",
-        "input_audio_cache": "0.0000001",
-        "web_search": "0.014",
-        "internal_reasoning": "0.0000025",
-        "input_cache_read": "0.00000003",
-        "input_cache_write": "0.0000000833333333333333"
-      }
-    },
-    {
-      "id": "google/gemini-2.5-pro",
-      "canonical_slug": "google/gemini-2.5-pro",
-      "name": "Google: Gemini 2.5 Pro",
-      "context_length": 1048576,
-      "pricing": {
-        "prompt": "0.00000125",
-        "completion": "0.00001",
-        "image": "0.00000125",
-        "audio": "0.00000125",
-        "input_audio_cache": "0.000000125",
-        "web_search": "0.014",
-        "internal_reasoning": "0.00001",
-        "input_cache_read": "0.000000125",
-        "input_cache_write": "0.000000375",
-        "overrides": [
-          {
-            "min_prompt_tokens": 200000,
-            "prompt": "0.0000025",
-            "completion": "0.000015",
-            "audio": "0.0000025",
-            "input_audio_cache": "0.00000025",
-            "input_cache_read": "0.00000025"
-          }
-        ]
-      }
-    },
-    {
       "id": "openai/o3-pro",
       "canonical_slug": "openai/o3-pro-2025-06-10",
       "name": "OpenAI: o3 Pro",
@@ -5532,7 +5546,8 @@
       "context_length": 163840,
       "pricing": {
         "prompt": "0.0000005",
-        "completion": "0.00000218"
+        "completion": "0.00000215",
+        "input_cache_read": "0.00000035"
       }
     },
     {
@@ -5600,18 +5615,6 @@
       }
     },
     {
-      "id": "openai/o4-mini:batch",
-      "canonical_slug": "openai/o4-mini-2025-04-16",
-      "name": "OpenAI: o4 Mini (batch)",
-      "context_length": 200000,
-      "pricing": {
-        "prompt": "0.00000055",
-        "completion": "0.0000022",
-        "web_search": "0.01",
-        "input_cache_read": "0.0000001375"
-      }
-    },
-    {
       "id": "openai/gpt-4.1",
       "canonical_slug": "openai/gpt-4.1-2025-04-14",
       "name": "OpenAI: GPT-4.1",
@@ -5667,20 +5670,7 @@
       "pricing": {
         "prompt": "0.0000001",
         "completion": "0.0000004",
-        "web_search": "0.01",
         "input_cache_read": "0.00000003"
-      }
-    },
-    {
-      "id": "openai/gpt-4.1-nano:batch",
-      "canonical_slug": "openai/gpt-4.1-nano-2025-04-14",
-      "name": "OpenAI: GPT-4.1 Nano (batch)",
-      "context_length": 1047576,
-      "pricing": {
-        "prompt": "0.00000005",
-        "completion": "0.0000002",
-        "web_search": "0.01",
-        "input_cache_read": "0.0000000125"
       }
     },
     {
@@ -5730,9 +5720,8 @@
       "name": "Google: Gemma 3 4B",
       "context_length": 131072,
       "pricing": {
-        "prompt": "0.00000004",
-        "completion": "0.00000005",
-        "input_cache_read": "0.00000002"
+        "prompt": "0.00000005",
+        "completion": "0.0000001"
       }
     },
     {
@@ -5821,17 +5810,6 @@
       }
     },
     {
-      "id": "mistralai/mistral-saba",
-      "canonical_slug": "mistralai/mistral-saba-2502",
-      "name": "Mistral: Saba",
-      "context_length": 32768,
-      "pricing": {
-        "prompt": "0.0000002",
-        "completion": "0.0000006",
-        "input_cache_read": "0.00000002"
-      }
-    },
-    {
       "id": "aion-labs/aion-rp-llama-3.1-8b",
       "canonical_slug": "aion-labs/aion-rp-llama-3.1-8b",
       "name": "AionLabs: Aion-RP 1.0 (8B)",
@@ -5874,18 +5852,6 @@
       }
     },
     {
-      "id": "openai/o3-mini:batch",
-      "canonical_slug": "openai/o3-mini-2025-01-31",
-      "name": "OpenAI: o3 Mini (batch)",
-      "context_length": 200000,
-      "pricing": {
-        "prompt": "0.00000055",
-        "completion": "0.0000022",
-        "web_search": "0.01",
-        "input_cache_read": "0.000000275"
-      }
-    },
-    {
       "id": "mistralai/mistral-small-24b-instruct-2501",
       "canonical_slug": "mistralai/mistral-small-24b-instruct-2501",
       "name": "Mistral: Mistral Small 3",
@@ -5922,8 +5888,8 @@
       "name": "DeepSeek: DeepSeek V3",
       "context_length": 163840,
       "pricing": {
-        "prompt": "0.0000002574",
-        "completion": "0.0000010287"
+        "prompt": "0.00000032",
+        "completion": "0.00000089"
       }
     },
     {
@@ -5989,17 +5955,6 @@
       }
     },
     {
-      "id": "mistralai/mistral-large-2407",
-      "canonical_slug": "mistralai/mistral-large-2407",
-      "name": "Mistral Large 2407",
-      "context_length": 131072,
-      "pricing": {
-        "prompt": "0.000002",
-        "completion": "0.000006",
-        "input_cache_read": "0.0000002"
-      }
-    },
-    {
       "id": "qwen/qwen-2.5-coder-32b-instruct",
       "canonical_slug": "qwen/qwen-2.5-coder-32b-instruct",
       "name": "Qwen2.5 Coder 32B Instruct",
@@ -6017,17 +5972,6 @@
       "pricing": {
         "prompt": "0.0000004",
         "completion": "0.0000004"
-      }
-    },
-    {
-      "id": "anthracite-org/magnum-v4-72b",
-      "canonical_slug": "anthracite-org/magnum-v4-72b",
-      "name": "Magnum v4 72B",
-      "context_length": 32768,
-      "pricing": {
-        "prompt": "0.0000025",
-        "completion": "0.000005",
-        "input_cache_read": "0.0000025"
       }
     },
     {
@@ -6068,16 +6012,6 @@
       "pricing": {
         "prompt": "0.0000025",
         "completion": "0.00001"
-      }
-    },
-    {
-      "id": "sao10k/l3.1-euryale-70b",
-      "canonical_slug": "sao10k/l3.1-euryale-70b",
-      "name": "Sao10K: Llama 3.1 Euryale 70B v2.2",
-      "context_length": 131072,
-      "pricing": {
-        "prompt": "0.00000085",
-        "completion": "0.00000085"
       }
     },
     {
@@ -6162,7 +6096,6 @@
       "pricing": {
         "prompt": "0.000000075",
         "completion": "0.0000003",
-        "web_search": "0.01",
         "input_cache_read": "0.0000000375"
       }
     },
@@ -6205,104 +6138,17 @@
       "pricing": {
         "prompt": "0.00000125",
         "completion": "0.000005",
-        "web_search": "0.01",
         "input_cache_read": "0.000000625"
-      }
-    },
-    {
-      "id": "mistralai/mixtral-8x22b-instruct",
-      "canonical_slug": "mistralai/mixtral-8x22b-instruct",
-      "name": "Mistral: Mixtral 8x22B Instruct",
-      "context_length": 65536,
-      "pricing": {
-        "prompt": "0.000002",
-        "completion": "0.000006",
-        "input_cache_read": "0.0000002"
-      }
-    },
-    {
-      "id": "openai/gpt-4-turbo:batch",
-      "canonical_slug": "openai/gpt-4-turbo",
-      "name": "OpenAI: GPT-4 Turbo (batch)",
-      "context_length": 128000,
-      "pricing": {
-        "prompt": "0.000005",
-        "completion": "0.000015",
-        "web_search": "0.01"
-      }
-    },
-    {
-      "id": "mistralai/mistral-large",
-      "canonical_slug": "mistralai/mistral-large",
-      "name": "Mistral Large",
-      "context_length": 128000,
-      "pricing": {
-        "prompt": "0.000002",
-        "completion": "0.000006",
-        "input_cache_read": "0.0000002"
-      }
-    },
-    {
-      "id": "openai/gpt-3.5-turbo-0613",
-      "canonical_slug": "openai/gpt-3.5-turbo-0613",
-      "name": "OpenAI: GPT-3.5 Turbo (older v0613)",
-      "context_length": 4095,
-      "pricing": {
-        "prompt": "0.000001",
-        "completion": "0.000002"
-      }
-    },
-    {
-      "id": "openai/gpt-3.5-turbo-16k",
-      "canonical_slug": "openai/gpt-3.5-turbo-16k",
-      "name": "OpenAI: GPT-3.5 Turbo 16k",
-      "context_length": 16385,
-      "pricing": {
-        "prompt": "0.000003",
-        "completion": "0.000004"
-      }
-    },
-    {
-      "id": "mancer/weaver",
-      "canonical_slug": "mancer/weaver",
-      "name": "Mancer: Weaver (alpha)",
-      "context_length": 8000,
-      "pricing": {
-        "prompt": "0.0000003",
-        "completion": "0.0000005",
-        "input_cache_read": "0.0000003"
-      }
-    },
-    {
-      "id": "undi95/remm-slerp-l2-13b",
-      "canonical_slug": "undi95/remm-slerp-l2-13b",
-      "name": "ReMM SLERP 13B",
-      "context_length": 6144,
-      "pricing": {
-        "prompt": "0.0000003",
-        "completion": "0.0000005",
-        "input_cache_read": "0.0000002"
       }
     },
     {
       "id": "gryphe/mythomax-l2-13b",
       "canonical_slug": "gryphe/mythomax-l2-13b",
       "name": "MythoMax 13B",
-      "context_length": 8192,
+      "context_length": 4096,
       "pricing": {
-        "prompt": "0.0000003",
-        "completion": "0.0000005",
-        "input_cache_read": "0.0000002"
-      }
-    },
-    {
-      "id": "openai/gpt-4",
-      "canonical_slug": "openai/gpt-4",
-      "name": "OpenAI: GPT-4",
-      "context_length": 8191,
-      "pricing": {
-        "prompt": "0.00003",
-        "completion": "0.00006"
+        "prompt": "0.00000008",
+        "completion": "0.00000011"
       }
     },
     {
